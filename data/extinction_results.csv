@@ -1,0 +1,11 @@
+,Access asym (default),"Access sym ctx, no drift","Access asym ctx, no drift","Access sym ctx, both drift",Rescorla-Wagner
+SR: test after 1 d,0.093,0.001,0.001,0.001,0.0
+SR: test after 30 d,0.923,0.001,0.001,0.0,0.0
+Renewal AAA (control),0.093,0.001,0.001,0.001,0.0
+Renewal ABA,0.901,0.729,0.894,0.597,0.262
+Renewal ABC,0.707,0.243,0.7,0.199,0.121
+Renewal AAB,0.69,0.0,0.68,0.0,0.0
+Reinstatement: no US,0.177,0.001,0.001,0.001,0.0
+Reinstatement: US alone,0.766,0.59,0.59,0.59,0.15
+Acquisition: trials to 0.8 (original),6.0,6.0,6.0,6.0,5.0
+Acquisition: trials to 0.8 (reacquisition),5.0,6.0,6.0,6.0,5.0

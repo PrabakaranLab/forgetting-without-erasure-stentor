@@ -1,0 +1,19 @@
+Pulsed: organisms 69, detached 44, detached without contraction 0
+Continuous: organisms 188, left 140, left without contraction 34
+Hazard trend pulsed: slope -0.172 (SE 0.096), p = 0.072, 154 person-periods
+Hazard trend continuous: slope -0.031 (SE 0.020), p = 0.118, 1095 person-periods
+Responding pulses 122. Contraction first: first pulse 25/66, later pulses 34/56; Fisher p = 0.018
+Within cells (25 with first and later responses): 12 switched to contraction first, 2 away; sign test p = 0.013
+Median latency of first response: first pulse 5 s, later pulses 4.5 s
+Gate fit: kp=0.0102 kd=0.0513 q=0.599 detachment threshold=11; chi2 = 79.86 (4 parameters)
+                  target    data  model_fit      z
+                P(leave)   0.745      0.766  0.669
+P(leave, no contraction)   0.181      0.215  1.222
+            first = bend   0.670      0.823  4.444
+           first = cilia   0.170      0.153 -0.640
+     first = contraction   0.154      0.019 -5.149
+             P(reversal)   0.521      0.711  5.219
+     median contractions   3.000      2.000 -2.000
+median time to leave (s) 242.500    240.951 -0.062
+Heterogeneous gate fit: kp=0.0103 kd=0.0469 q=0.599 thD=11 sigma=0.486; chi2 = 80.33 (5 parameters)
+Model contraction-first fraction, naive vs experienced (kinase x1.87): 0.025 vs 0.050

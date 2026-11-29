@@ -1,0 +1,39 @@
+Parameter sets per model and kind:
+model  kind     
+CIFF   OAT           28
+       joint        200
+       published      1
+CNF    OAT           28
+       joint        200
+       published      1
+
+Habituating and recovering sets:
+model  kind     
+CIFF   OAT           28
+       joint         37
+       published      1
+CNF    OAT           28
+       joint        200
+       published      1
+Non-habituating: {('CIFF', 'joint'): 163}
+
+CIFF joint habituating sets: 37
+Overshoot after rest (probe/naive > 1.05 at 3 recovery times): 32/37 = 86.5%
+Median time to cross 95% recovery, in units of 1/mu_1: 0.12
+
+Sets in eckert_mu1.json:
+model  kind     
+CIFF   OAT           28
+       joint         37
+       published      1
+CNF    OAT           28
+       joint        200
+       published      1
+1 max |sav|*e^k = 2.94
+3 max |sav|*e^k = 21.68
+10 max |sav|*e^k = 23764.74
+30 max |sav|*e^k = 11529845780650.89
+\nDecay-rate check:
+model  slowest_nonzero_rate     kMi2  measured_savings_decay    ratio
+ CIFF              0.001471 0.001471                0.001461 0.993219
+  CNF              0.000423 0.000423                0.000423 0.999558

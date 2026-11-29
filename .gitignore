@@ -1,0 +1,9 @@
+# Generated outputs and caches
+results/
+__pycache__/
+*.py[cod]
+.DS_Store
+.venv/
+
+# Published third-party raw spreadsheets (see data/raw/README.md; parsed CSVs are in data/)
+data/raw/*.xlsx

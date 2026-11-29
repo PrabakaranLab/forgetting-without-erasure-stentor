@@ -1,0 +1,102 @@
+model,row_type,name,target_id,target_value,sigma,objective_form,prediction,standardized_residual,note
+A,target,T23_hab_half,T23,6.047,0.9,eq,5.652871941709152,-0.4379200647676088,
+A,target,T24_hab_plateau,T24,0.2051,0.05,eq,0.20513901957104552,0.0007803914209103535,
+A,target,T31_rec_half,T31,6.029,0.9,eq,6.278175690227789,0.2768618780308765,
+A,target,T32_rec_plateau,T32,0.81,0.05,eq,0.8109068559750326,0.018137119500651888,
+A,target,T07_frac_recovered_15min,T07,0.9,0.061,eq,0.923143085253572,0.37939484022249187,
+A,target,T06_p21_train,T06,0.001,0.5,log,0.0014593964829778816,0.32834659060986393,
+A,target,T09_p12_low_over_high,T09,2.0,0.5,eq,1.0508650041922833,-1.8982699916154333,
+A,target,T10_vh_slowdown,T10,4.5,0.75,eq,4.50448487900048,0.005979838667306818,
+A,target,T12_vh_dwell_cv,T12,0.4472135954999579,0.1,eq,0.5069504554252486,0.5973685992529071,
+A,target,T02_dwell_cv,T02,0.9529260526678008,0.15,geom,0.1596757545671759,-5.288335320670833,
+A,target,T13_fracH_2p5min,T13,0.9,0.05,ge,0.8696368405407986,-0.6072631891840286,
+A,target,T14_time_ratio,T14,10.0,0.1,gelog,45.22971507153444,0.0,
+A,target,T15_stim_ratio,T15,1.0,0.1,gelog,1.1054679411736503,0.0,
+A,target,T40_savings_ratio,T40,0.8888888888888888,0.05,eq,0.8939858101459247,0.10193842514071738,
+A,parameter,P1,,,,,0.7857145831625043,,"bounds [0.5,1.0]"
+A,parameter,P2,,,,,0.22593940251780142,,"bounds [0.0,0.5]"
+A,parameter,kf,,,,,0.8558406474182287,,"bounds [0.01,10] log"
+A,parameter,kb,,,,,0.18779275030531065,,"bounds [0.01,10] log"
+A,parameter,K0,,,,,0.03632283236159506,,"bounds [0.01,1.0] log"
+A,parameter,gamma,,,,,0.2381537409071996,,"bounds [0.0,6.0]"
+A,parameter,u_VH,,,,,4.606800998309447,,"bounds [1.4,12.0]"
+A,parameter,h,,,,,39.966063833814225,,"bounds [1.0,40.0] AT BOUND"
+A,parameter,w,,,,,0.338692696765617,,"bounds [0.0001,5.0] log"
+A,parameter,c,,,,,0.010003899690714526,,"bounds [0.01,1.0] log AT BOUND"
+A,parameter,tau_g,,,,,4.816867112093028,,"bounds [0.3,120] log"
+A,summary,chi2,,,,,32.826472425324305,,
+A,summary,k_free_params,,,,,11.0,,
+A,summary,n_targets,,,,,14.0,,
+A,summary,AIC=chi2+2k,,,,,54.826472425324305,,
+A,summary,BIC=chi2+k*ln(n),,,,,61.85610305109215,,
+A,fixed,U_H (5.3/4.0 mm swing ratio),,,,,1.325,,
+A,fixed,CV of P2 across cells (Rajan 2023 T18),,,,,0.7,,
+A,fixed,"u_write (A, A2 only)",,,,,0.5,,
+A2,target,T23_hab_half,T23,6.047,0.9,eq,6.033153322690015,-0.015385197011094457,
+A2,target,T24_hab_plateau,T24,0.2051,0.05,eq,0.20481772328633618,-0.005645534273276409,
+A2,target,T31_rec_half,T31,6.029,0.9,eq,6.1238703650538335,0.10541151672648179,
+A2,target,T32_rec_plateau,T32,0.81,0.05,eq,0.8100576615686989,0.0011532313739759381,
+A2,target,T07_frac_recovered_15min,T07,0.9,0.061,eq,0.9999996665048536,1.6393387951615344,
+A2,target,T06_p21_train,T06,0.001,0.5,log,0.0012215061759260903,0.17379133420931847,
+A2,target,T09_p12_low_over_high,T09,2.0,0.5,eq,1.6459560760993879,-0.7080878478012242,
+A2,target,T10_vh_slowdown,T10,4.5,0.75,eq,4.587754823088,0.11700643078399982,
+A2,target,T12_vh_dwell_cv,T12,0.4472135954999579,0.1,eq,0.48857066435283947,0.4135706885288154,
+A2,target,T02_dwell_cv,T02,0.9260084270660993,0.15,geom,0.5791167823791211,-2.312610964579855,
+A2,target,T13_fracH_2p5min,T13,0.9,0.05,ge,0.8961739637382931,-0.07652072523413933,
+A2,target,T14_time_ratio,T14,10.0,0.1,gelog,27.228371447338112,0.0,
+A2,target,T15_stim_ratio,T15,1.0,0.1,gelog,1.8363198877576674,0.0,
+A2,target,T40_savings_ratio,T40,0.8888888888888888,0.05,eq,0.9999964461715986,2.2221511456541942,
+A2,parameter,P1,,,,,0.7695204017168034,,"bounds [0.5,1.0]"
+A2,parameter,P2,,,,,0.21487640552787451,,"bounds [0.0,0.5]"
+A2,parameter,kf,,,,,0.9207469798557231,,"bounds [0.01,10] log"
+A2,parameter,kb,,,,,1.0540807649849924,,"bounds [0.01,10] log"
+A2,parameter,K0,,,,,0.010016881470591226,,"bounds [0.01,1.0] log"
+A2,parameter,gamma,,,,,1.0318694255404195,,"bounds [0.0,6.0]"
+A2,parameter,u_VH,,,,,2.2746040894790998,,"bounds [1.4,12.0]"
+A2,parameter,h,,,,,39.99979788017273,,"bounds [1.0,40.0] AT BOUND"
+A2,parameter,w,,,,,4.99764972936688,,"bounds [0.0001,5.0] log AT BOUND"
+A2,parameter,c,,,,,0.018227415061495608,,"bounds [0.001,1.0] log"
+A2,parameter,tau_g1,,,,,0.6318286069305484,,"bounds [0.3,120] log"
+A2,parameter,tau_g2,,,,,27.822902959845766,,"bounds [5,10000.0] log"
+A2,summary,chi2,,,,,13.707116835789762,,
+A2,summary,k_free_params,,,,,12.0,,
+A2,summary,n_targets,,,,,14.0,,
+A2,summary,AIC=chi2+2k,,,,,37.70711683578976,,
+A2,summary,BIC=chi2+k*ln(n),,,,,45.37580479117286,,
+A2,fixed,U_H (5.3/4.0 mm swing ratio),,,,,1.325,,
+A2,fixed,CV of P2 across cells (Rajan 2023 T18),,,,,0.7,,
+A2,fixed,"u_write (A, A2 only)",,,,,0.5,,
+D,target,T23_hab_half,T23,6.047,0.9,eq,6.13621570045739,0.09912855606376682,
+D,target,T24_hab_plateau,T24,0.2051,0.05,eq,0.2002540821734204,-0.09691835653159231,
+D,target,T31_rec_half,T31,6.029,0.9,eq,5.859600010126588,-0.18822221097045774,
+D,target,T32_rec_plateau,T32,0.81,0.05,eq,0.8106937888169772,0.013875776339542512,
+D,target,T07_frac_recovered_15min,T07,0.9,0.061,eq,0.999999953121935,1.6393434938022131,
+D,target,T06_p21_train,T06,0.001,0.5,log,0.0010277276797469037,0.023756107040962426,
+D,target,T09_p12_low_over_high,T09,2.0,0.5,eq,1.8908781403589885,-0.21824371928202302,
+D,target,T10_vh_slowdown,T10,4.5,0.75,eq,4.47990215994114,-0.02679712007847949,
+D,target,T12_vh_dwell_cv,T12,0.4472135954999579,0.1,eq,0.4481246463766386,0.009110508766806968,
+D,target,T02_dwell_cv,T02,0.9189643657466449,0.15,geom,0.6094207313325681,-2.0636242294271785,
+D,target,T13_fracH_2p5min,T13,0.9,0.05,ge,0.8967086578515604,-0.06582684296879249,
+D,target,T14_time_ratio,T14,10.0,0.1,gelog,22.777213776695916,0.0,
+D,target,T15_stim_ratio,T15,1.0,0.1,gelog,2.195176306030748,0.0,
+D,target,T40_savings_ratio,T40,0.8888888888888888,0.05,eq,0.8814612834414128,-0.1485521089495201,
+D,parameter,P1,,,,,0.7745018220670551,,"bounds [0.5,1.0]"
+D,parameter,P2,,,,,0.2047420752711365,,"bounds [0.0,0.5]"
+D,parameter,kf,,,,,0.925106742048943,,"bounds [0.01,10] log"
+D,parameter,kb,,,,,1.1951378734305587,,"bounds [0.01,10] log"
+D,parameter,K0,,,,,0.3925451500767111,,"bounds [0.01,1.0] log"
+D,parameter,gamma,,,,,1.297653538334835,,"bounds [0.0,6.0]"
+D,parameter,u_VH,,,,,1.9852099892097277,,"bounds [1.4,12.0]"
+D,parameter,h,,,,,30.33244193765581,,"bounds [1.0,40.0]"
+D,parameter,a1,,,,,1.1278528716959624,,"bounds [0.01,5.0] log"
+D,parameter,a2,,,,,0.008210732230261666,,"bounds [0.0001,1.0] log"
+D,parameter,tau1,,,,,0.9981794232266586,,"bounds [0.3,120] log"
+D,parameter,tau2,,,,,123.47398408381554,,"bounds [5,10000.0] log"
+D,summary,chi2,,,,,7.076228490253138,,
+D,summary,k_free_params,,,,,12.0,,
+D,summary,n_targets,,,,,14.0,,
+D,summary,AIC=chi2+2k,,,,,31.076228490253136,,
+D,summary,BIC=chi2+k*ln(n),,,,,38.744916445636235,,
+D,fixed,U_H (5.3/4.0 mm swing ratio),,,,,1.325,,
+D,fixed,CV of P2 across cells (Rajan 2023 T18),,,,,0.7,,
+D,fixed,"u_write (A, A2 only)",,,,,0.5,,
